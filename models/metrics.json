@@ -1,0 +1,133 @@
+{
+  "regression": {
+    "final_gpa": {
+      "mae": 0.1149,
+      "mse": 0.0232,
+      "r2": 0.8558
+    },
+    "final_percentage": {
+      "mae": 2.8688,
+      "mse": 14.4847,
+      "r2": 0.8558
+    }
+  },
+  "classification": {
+    "grade": {
+      "accuracy": 0.7,
+      "report": {
+        "A": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "B": {
+          "precision": 0.631578947368421,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.676056338028169,
+          "support": 33.0
+        },
+        "B+": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6363636363636364,
+          "f1-score": 0.6511627906976745,
+          "support": 22.0
+        },
+        "C": {
+          "precision": 0.8148148148148148,
+          "recall": 0.6875,
+          "f1-score": 0.7457627118644068,
+          "support": 32.0
+        },
+        "D": {
+          "precision": 0.8333333333333334,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.8695652173913043,
+          "support": 11.0
+        },
+        "accuracy": 0.7,
+        "macro avg": {
+          "precision": 0.5892787524366472,
+          "recall": 0.5920454545454545,
+          "f1-score": 0.5885094115963109,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7074951267056531,
+          "recall": 0.7,
+          "f1-score": 0.7006506472124379,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          5,
+          4,
+          0
+        ],
+        [
+          2,
+          6,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          22,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          10
+        ]
+      ]
+    },
+    "pass_fail": {
+      "accuracy": 1.0,
+      "report": {
+        "Pass": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          100
+        ]
+      ]
+    }
+  },
+  "training_samples": 400,
+  "testing_samples": 100,
+  "k_neighbors": 5
+}

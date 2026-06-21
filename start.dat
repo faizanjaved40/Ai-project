@@ -1,0 +1,25 @@
+# Student Performance Predictor - Project Startup File
+# Double-click start.bat OR run commands below in terminal
+
+PROJECT_NAME=Student Performance Predictor Using Machine Learning
+VERSION=1.0
+WEB_PORT=8501
+
+# Step 1: Install dependencies
+INSTALL=pip install -r requirements.txt
+
+# Step 2: Generate dataset (if missing) and train KNN models
+TRAIN=python train_model.py
+
+# Step 3: Launch web application (Streamlit)
+RUN=python -m streamlit run app.py --server.port 8501
+
+# Quick start (Windows): start.bat
+# Quick start (Manual):
+#   pip install -r requirements.txt
+#   python train_model.py
+#   streamlit run app.py
+
+# Dataset included: student_data.csv (500 records)
+# External dataset link (optional):
+# https://www.kaggle.com/datasets/mahmoudelhemaly/students-grading-dataset
